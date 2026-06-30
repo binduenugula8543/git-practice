@@ -1,1 +1,2 @@
-"Hello" 
+Hello Git
+I am learning Git
